@@ -1,0 +1,3 @@
+URL: https://example.com/tin-tuc/bai-viet-1
+Title: TestTitle
+Content: TestContent
